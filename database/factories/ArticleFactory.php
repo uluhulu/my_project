@@ -19,7 +19,7 @@ class ArticleFactory extends Factory
         return [
             'title' => fake()->sentence(),
             'text' => fake()->text(),
-            'users_id' => rand(1, 11),
+            'users_id' => rand(1, 10),
             'date_public' => fake()->date(),
         ];
     }
